@@ -48,15 +48,20 @@
       </div>
     </div>
     <div class="hero-film">
-      <p class="film-tag">◈ OUR SHORT FILM</p>
-      <div class="film-frame">
-        <video id="hero-film" src="SILENT-ECHOES_Digital-humanity.mp4" muted loop playsinline preload="metadata" aria-label="Silent Echoes — the short film"></video>
-        <button id="film-toggle" class="film-toggle" aria-label="Play the film with sound">▶</button>
+      <!-- Both films are locked until the class presentation.
+           To reveal version 1, put back:
+           <div class="film-frame">
+             <video id="hero-film" src="SILENT-ECHOES_Digital-humanity.mp4" muted loop playsinline preload="metadata" aria-label="Silent Echoes — the short film"></video>
+             <button id="film-toggle" class="film-toggle" aria-label="Play the film with sound">▶</button>
+           </div>
+           To reveal the full film, replace its .soon-frame with a <video src="Silent-Echoes_Film.mp4" controls>. -->
+      <p class="film-tag">◈ OUR SHORT FILM — VERSION 1</p>
+      <div class="soon-frame" role="img" aria-label="Silent Echoes, version 1 — locked until our presentation">
+        <span class="soon-lock" aria-hidden="true">● ENCRYPTED</span>
+        <span class="soon-text soon-text--long glitch" data-text="CLASSIFIED">CLASSIFIED</span>
+        <span class="soon-sub">Access granted after our class presentation.</span>
       </div>
-      <p class="film-cap">click ▶ for sound — the film plays muted as a live teaser</p>
 
-      <!-- Full film: locked until the class premiere.
-           To reveal, replace .soon-frame with a <video src="Silent-Echoes_Film.mp4" controls>. -->
       <div class="premiere">
         <p class="film-tag">◈ NEW — THE FULL FILM</p>
         <div class="soon-frame" role="img" aria-label="Silent Echoes, the full film — coming soon">

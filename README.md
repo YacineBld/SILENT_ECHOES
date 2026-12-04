@@ -26,11 +26,11 @@ The site is structured as a descent through five chapters, framed by an introduc
 | **This is happening — Now** | Live feed | Real headlines pulled live from BBC and The Guardian RSS feeds, filtered by topic, with curated fallback links. |
 | **Sources & Credits** | — | Every statistic and video is referenced. |
 
-The hero section features the original short film **"Silent Echoes — Digital Humanity"** (`SILENT-ECHOES_Digital-humanity.mp4`), playing as a live teaser.
+The hero section holds our two original films. Both stay **locked until our class presentation** so nothing is spoiled: **version 1** of the short film (*"Silent Echoes — Digital Humanity"*) shows a "CLASSIFIED" card, and the full film shows a "SOON" card.
 
 ## 🎬 New: *Silent Echoes* — the full film (coming soon)
 
-The project now includes a full animated short film. It sits right under the teaser at the top of the page, but it stays **locked behind a "SOON" card** until it has premiered in class.
+The project now includes a full animated short film. It sits right under version 1 at the top of the page, but it stays **locked behind a "SOON" card** until it has premiered in class.
 
 **Overview.** Over one year, from March to December, we follow **Yacine, 16**. His phone opens the whole world: he learns, he visits Tokyo without leaving his room, and he helps his grandfather send his very first voice message. But little by little, every time he chooses the screen over a real person, that person fades away. Not a rejection of technology, but a reflection on its two sides.
 
@@ -42,8 +42,8 @@ The project now includes a full animated short film. It sits right under the tea
 
 ## Features
 
-- 🎬 Original teaser film in the hero section, plus lazy-loaded YouTube embeds (thumbnail first, player on click)
-- 🔒 A locked "SOON" slot for the full animated film, revealed after the class premiere
+- 🔒 Two original films in the hero section (version 1 and the full animated film), locked until the class premiere
+- 🎬 Lazy-loaded YouTube embeds (thumbnail first, player on click)
 - 💬 Branching interactive story with multiple endings
 - 🧠 Mini-games, quiz, calculator and a printable digital pledge
 - 📰 Live news feed via RSS (through the rss2json API)
@@ -71,7 +71,7 @@ SILENT_ECHOES/
 ├── js/
 │   ├── data.js                         # Content: story, quiz, videos, feeds
 │   └── main.js                         # Interactivity and widgets
-└── SILENT-ECHOES_Digital-humanity.mp4  # Teaser film (the full film is added after the premiere)
+└── (films)                             # Added after the class premiere
 ```
 
 ## Run it locally
