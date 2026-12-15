@@ -26,11 +26,11 @@ The site is structured as a descent through five chapters, framed by an introduc
 | **This is happening — Now** | Live feed | Real headlines pulled live from BBC and The Guardian RSS feeds, filtered by topic, with curated fallback links. |
 | **Sources & Credits** | — | Every statistic and video is referenced. |
 
-The hero section holds our two original films. Both stay **locked until our class presentation** so nothing is spoiled: **version 1** of the short film (*"Silent Echoes — Digital Humanity"*) shows a "CLASSIFIED" card, and the full film shows a "SOON" card.
+The hero section holds our two original films: **the full film**, now available to watch, and **version 1** (*"Silent Echoes — Digital Humanity"*), still locked behind a "CLASSIFIED" card.
 
-## 🎬 New: *Silent Echoes* — the full film (coming soon)
+## 🎬 New: *Silent Echoes* — the full film
 
-The project now includes a full animated short film. It sits right under version 1 at the top of the page, but it stays **locked behind a "SOON" card** until it has premiered in class.
+The project now includes a full animated short film. Watch it at the top of the [live site](https://yacinebld.github.io/SILENT_ECHOES/) (`Silent-Echoes_Film.mp4`).
 
 **Overview.** Over one year, from March to December, we follow **Yacine, 16**. His phone opens the whole world: he learns, he visits Tokyo without leaving his room, and he helps his grandfather send his very first voice message. But little by little, every time he chooses the screen over a real person, that person fades away. Not a rejection of technology, but a reflection on its two sides.
 
@@ -42,7 +42,7 @@ The project now includes a full animated short film. It sits right under version
 
 ## Features
 
-- 🔒 Two original films in the hero section (version 1 and the full animated film), locked until the class premiere
+- 🎞️ The full animated film, playable in the hero section (version 1 is still locked)
 - 🎬 Lazy-loaded YouTube embeds (thumbnail first, player on click)
 - 💬 Branching interactive story with multiple endings
 - 🧠 Mini-games, quiz, calculator and a printable digital pledge
@@ -71,7 +71,7 @@ SILENT_ECHOES/
 ├── js/
 │   ├── data.js                         # Content: story, quiz, videos, feeds
 │   └── main.js                         # Interactivity and widgets
-└── (films)                             # Added after the class premiere
+└── Silent-Echoes_Film.mp4              # The full animated film
 ```
 
 ## Run it locally
